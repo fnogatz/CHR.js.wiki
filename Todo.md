@@ -5,3 +5,4 @@
 * Add logical variables, i.e. support calling `CHR.leq($.A, $.B); CHR.leq($.B, $.A); console.log($.A === $.B)` in the `/examples/leq.chr` snippet.
 * JIT-Compilation, i.e. support calling `var CHR = require('./fib.chr')`.
 * Consider using ES6 Template Strings.
+* Use Promises instead of `return this` in constraint calling function, i.e. allow `CHR.fib(1,1).fib(2,1).upto(10000).then(function onFinish() { ... })` to call on finish of all rule applications. This would also allow to add constraints in parallel.
